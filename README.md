@@ -2,7 +2,7 @@
 
 Python analysis of Joliet Junior College and Lincoln Land Community College
 audit CSV exports. The scripts classify search reasons, summarize completeness,
-and export aggregate statistics.
+and export aggregate statistics. The CSVs can be found here <https://doi.org/10.15139/S3/KQTPLP>
 
 ## Setup
 
