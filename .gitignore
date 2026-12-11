@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Analysis inputs and generated outputs
+/data/*.csv
+/data/**/*.csv
+/data/MANIFEST.TXT
+analysis_output/
+*_sample.csv
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
